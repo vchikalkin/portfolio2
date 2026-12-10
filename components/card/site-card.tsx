@@ -13,7 +13,7 @@ export function SiteCard() {
   const resumeHref = getResumeUrl();
 
   return (
-    <div className="flex min-h-dvh flex-col px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-8 lg:h-dvh lg:overflow-hidden lg:px-12">
+    <div className="flex min-h-dvh flex-col px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-8 lg:px-12">
       <header className="flex items-center justify-between gap-3">
         <div className="flex items-center gap-2">
           <LocaleSwitcher />
@@ -24,14 +24,14 @@ export function SiteCard() {
             href={resumeHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm font-medium text-foreground underline-offset-4 transition-opacity hover:underline hover:opacity-70"
+            className="text-sm font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70"
           >
             {t('Card.resume')}
           </a>
         ) : null}
       </header>
 
-      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-center py-8 md:py-10">
+      <main className="mx-auto flex w-full max-w-5xl flex-1 flex-col justify-start py-6 md:justify-center md:py-10">
         <div className="max-w-2xl">
           <h1 className="font-display text-4xl leading-none font-medium tracking-tight text-balance sm:text-5xl md:text-6xl">
             {t('Card.name')}
@@ -59,7 +59,7 @@ export function SiteCard() {
                       rel="noopener noreferrer"
                       className="group block"
                     >
-                      <div className="text-sm font-medium transition-colors group-hover:text-accent">
+                      <div className="text-sm font-medium underline-offset-4 transition-colors group-hover:text-accent group-hover:underline group-focus-visible:underline">
                         {t(`Experience.items.${item.id}.title`)}
                       </div>
                       <div className="mt-0.5 text-xs text-muted-foreground">
@@ -111,7 +111,7 @@ export function SiteCard() {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-medium underline-offset-4 transition-colors hover:text-accent hover:underline"
+                      className="text-sm font-medium underline-offset-4 transition-colors hover:text-accent hover:underline focus-visible:underline"
                     >
                       {t(`Projects.items.${item.id}.title`)}
                     </a>
@@ -122,25 +122,25 @@ export function SiteCard() {
           </section>
         </div>
 
-        <footer className="mt-10 border-t border-border-subtle pt-6 md:mt-12">
+        <footer className="mt-8 border-t border-border-subtle pt-5 md:mt-12 md:pt-6">
           <h2 className="sr-only">{t('Card.contact')}</h2>
           <ul className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
+            <li>
+              <a
+                href={siteConfig.links.telegram}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70"
+              >
+                {t('Contact.telegram')}
+              </a>
+            </li>
             <li>
               <a
                 href={`mailto:${siteConfig.email}`}
                 className="transition-colors hover:text-accent"
               >
                 {siteConfig.email}
-              </a>
-            </li>
-            <li>
-              <a
-                href={siteConfig.links.telegram}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="transition-colors hover:text-accent"
-              >
-                {t('Contact.telegram')}
               </a>
             </li>
             <li>
