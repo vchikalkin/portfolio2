@@ -12,7 +12,7 @@ export function LocaleSwitcher() {
   return (
     <nav
       aria-label={t('label')}
-      className="flex gap-0.5 rounded-md border border-border-subtle p-0.5"
+      className="flex gap-0.5 rounded-md border border-transparent p-0.5 hover:border-border-subtle"
     >
       {routing.locales.map((nextLocale) => {
         const isActive = locale === nextLocale;

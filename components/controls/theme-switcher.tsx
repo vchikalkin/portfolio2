@@ -95,7 +95,7 @@ export function ThemeSwitcher() {
   );
 
   const shellClassName =
-    'flex gap-0.5 rounded-md border border-border-subtle p-0.5';
+    'flex gap-0.5 rounded-md border border-transparent p-0.5 hover:border-border-subtle';
 
   if (!isMounted) {
     return (

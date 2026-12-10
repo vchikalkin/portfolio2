@@ -7,6 +7,13 @@ import { getResumeUrl, siteConfig } from '@/config/site';
 import { experienceItems } from '@/data/experience';
 import { projectItems } from '@/data/projects';
 import { skillItems } from '@/data/skills';
+import { cn } from '@/lib/utils';
+
+/** Purple accent + underline on hover/focus only. */
+const linkAccentClassName =
+  'underline-offset-4 transition-colors hover:text-accent hover:underline focus-visible:text-accent focus-visible:underline';
+const linkAccentInGroupClassName =
+  'underline-offset-4 transition-colors group-hover:text-accent group-hover:underline group-focus-visible:text-accent group-focus-visible:underline';
 
 export function SiteCard() {
   const t = useTranslations();
@@ -15,7 +22,7 @@ export function SiteCard() {
   return (
     <div className="flex min-h-dvh flex-col px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-8 lg:px-12">
       <header className="flex items-center justify-between gap-3">
-        <div className="flex items-center gap-2">
+        <div className="flex items-center gap-2 opacity-70 transition-opacity focus-within:opacity-100 hover:opacity-100">
           <LocaleSwitcher />
           <ThemeSwitcher />
         </div>
@@ -59,7 +66,12 @@ export function SiteCard() {
                       rel="noopener noreferrer"
                       className="group block"
                     >
-                      <div className="text-sm font-medium underline-offset-4 transition-colors group-hover:text-accent group-hover:underline group-focus-visible:underline">
+                      <div
+                        className={cn(
+                          linkAccentInGroupClassName,
+                          'text-sm font-medium',
+                        )}
+                      >
                         {t(`Experience.items.${item.id}.title`)}
                       </div>
                       <div className="mt-0.5 text-xs text-muted-foreground">
@@ -82,12 +94,12 @@ export function SiteCard() {
             >
               {t('Card.stack')}
             </h2>
-            <ul className="flex flex-wrap gap-1.5">
+            <ul className="flex flex-wrap gap-x-3 gap-y-1">
               {skillItems.map((skillId) => {
                 return (
                   <li
                     key={skillId}
-                    className="rounded-md border border-border-subtle bg-secondary px-2 py-0.5 text-xs text-secondary-foreground"
+                    className="text-xs text-muted-foreground"
                   >
                     {t(`Skills.items.${skillId}`)}
                   </li>
@@ -111,7 +123,7 @@ export function SiteCard() {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="text-sm font-medium underline-offset-4 transition-colors hover:text-accent hover:underline focus-visible:underline"
+                      className={cn(linkAccentClassName, 'text-sm font-medium')}
                     >
                       {t(`Projects.items.${item.id}.title`)}
                     </a>
@@ -138,7 +150,7 @@ export function SiteCard() {
             <li>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="transition-colors hover:text-accent"
+                className={linkAccentClassName}
               >
                 {siteConfig.email}
               </a>
@@ -148,7 +160,7 @@ export function SiteCard() {
                 href={siteConfig.links.github}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-accent"
+                className={linkAccentClassName}
               >
                 {t('Contact.github')}
               </a>
@@ -158,7 +170,7 @@ export function SiteCard() {
                 href={siteConfig.links.linkedin}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="transition-colors hover:text-accent"
+                className={linkAccentClassName}
               >
                 {t('Contact.linkedin')}
               </a>

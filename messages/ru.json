@@ -1,12 +1,12 @@
 {
   "Meta": {
-    "title": "Владислав Чикалкин — Senior Frontend / Fullstack",
-    "description": "Senior Frontend / Fullstack разработчик. React, TypeScript, Next.js, JavaScript.",
+    "title": "Владислав Чикалкин · Senior Frontend / Fullstack",
+    "description": "Senior Frontend / Fullstack-разработчик. React, TypeScript, Next.js, JavaScript.",
     "jobTitle": "Senior Frontend Engineer"
   },
   "Card": {
     "name": "Владислав Чикалкин",
-    "tagline": "Senior Frontend / Fullstack Developer",
+    "tagline": "Senior Frontend / Fullstack-разработчик",
     "experience": "Опыт",
     "stack": "Стек",
     "projects": "Проекты",
@@ -17,12 +17,12 @@
     "items": {
       "evolution": {
         "title": "ЛК Эволюция",
-        "role": "Senior Fullstack Developer",
+        "role": "Senior Fullstack-разработчик",
         "period": "авг 2020 – н.в."
       },
       "carcade": {
         "title": "Carcade Leasing",
-        "role": "Fullstack Developer",
+        "role": "Fullstack-разработчик",
         "period": "июль 2018 – авг 2020"
       }
     }
