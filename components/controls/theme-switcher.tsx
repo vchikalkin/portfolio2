@@ -95,13 +95,13 @@ export function ThemeSwitcher() {
   );
 
   const shellClassName =
-    'flex gap-0.5 rounded-md border border-border-subtle p-0.5';
+    'flex gap-0.5 rounded-md border border-transparent p-0.5 hover:border-border-subtle';
 
   if (!isMounted) {
     return (
       <nav aria-label={t('label')} className={shellClassName}>
         {themeOptions.map((option) => (
-          <span key={option} className="size-7 rounded-md" aria-hidden="true" />
+          <span key={option} className="size-7 rounded-sm" aria-hidden="true" />
         ))}
       </nav>
     );
@@ -121,7 +121,7 @@ export function ThemeSwitcher() {
             aria-label={t(option)}
             aria-pressed={isActive}
             className={cn(
-              'inline-flex size-7 items-center justify-center rounded-md transition-colors',
+              'inline-flex size-7 items-center justify-center rounded-sm transition-colors',
               isActive
                 ? 'toggle-active'
                 : 'text-muted-foreground hover:bg-secondary hover:text-foreground',

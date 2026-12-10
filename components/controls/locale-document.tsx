@@ -39,7 +39,7 @@ export async function LocaleDocument({
     <html
       suppressHydrationWarning
       lang={locale}
-      className={`${ibmPlexSans.variable} ${sourceSerif.variable} ${ibmPlexMono.variable} dark h-full antialiased`}
+      className={`${ibmPlexSans.variable} ${sourceSerif.variable} ${ibmPlexMono.variable} h-full antialiased`}
     >
       <body className="min-h-dvh bg-background text-foreground">
         <ThemeProvider>

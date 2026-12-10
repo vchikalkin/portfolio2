@@ -8,7 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 ## Stack
 - Next.js 16, React 19, TypeScript, **pnpm**
-- Tailwind v4, next-intl (en, ru), MDX, next-themes
+- Tailwind v4, next-intl (en, ru), next-themes
 - Static export: `pnpm build:static` (`STATIC_EXPORT=true`)
 
 ## Architecture
