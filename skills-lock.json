@@ -67,6 +67,13 @@
       "source": "mattpocock/skills",
       "sourceType": "github"
     },
+    "emil-design-eng": {
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "computedHash": "3250d5b9ea1256307417ed83908e40fe9e0878a2b509606b8b5d8dc14aadb0bd",
+      "skillPath": "skills/emil-design-eng/SKILL.md",
+      "source": "emilkowalski/skills",
+      "sourceType": "github"
+    },
     "find-skills": {
       "computedHash": "",
       "skillPath": "skills/find-skills/SKILL.md",
@@ -92,6 +99,7 @@
       "sourceType": "github"
     },
     "frontend-design": {
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
       "skillPath": "skills/frontend-design/SKILL.md",
       "source": "anthropics/skills",
@@ -122,6 +130,13 @@
       "computedHash": "6da5d71e32eb66770b4c1ebe38b7e5c271bfca6290c9248aeb8449a84dbfe914",
       "skillPath": "SKILL.md",
       "source": "blader/humanizer",
+      "sourceType": "github"
+    },
+    "impeccable": {
+      "commit": "87f9c9a2402b1547fe9642314aff3817e01c81ca",
+      "computedHash": "aa961604eb0ff06cbb77a93957b8cdf3d250a9effcd76ef034f8504ef668a340",
+      "skillPath": ".agents/skills/impeccable/SKILL.md",
+      "source": "pbakaus/impeccable",
       "sourceType": "github"
     },
     "improve-ui": {
