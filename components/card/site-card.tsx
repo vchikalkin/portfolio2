@@ -23,6 +23,9 @@ const linkAccentInGroupClassName =
 export function SiteCard() {
   const t = useTranslations();
   const resumeHref = getResumeUrl();
+  const newTabHint = (
+    <span className="sr-only">{` (${t('A11y.newTab')})`}</span>
+  );
 
   return (
     <div className="flex min-h-dvh flex-col px-5 pt-[max(1.25rem,env(safe-area-inset-top))] pb-[max(1.25rem,env(safe-area-inset-bottom))] sm:px-8 lg:px-12">
@@ -42,6 +45,7 @@ export function SiteCard() {
             )}
           >
             {t('Card.resume')}
+            {newTabHint}
           </a>
         ) : null}
       </header>
@@ -88,6 +92,7 @@ export function SiteCard() {
                       <div className="mt-0.5 font-mono text-xs text-muted-foreground tabular-nums">
                         {t(`Experience.items.${item.id}.period`)}
                       </div>
+                      {newTabHint}
                     </a>
                   </li>
                 );
@@ -134,6 +139,7 @@ export function SiteCard() {
                       className={cn(linkAccentClassName, 'text-sm font-medium')}
                     >
                       {t(`Projects.items.${item.id}.title`)}
+                      {newTabHint}
                     </a>
                   </li>
                 );
@@ -156,6 +162,7 @@ export function SiteCard() {
                 )}
               >
                 {t('Contact.telegram')}
+                {newTabHint}
               </a>
             </li>
             <li>
@@ -174,6 +181,7 @@ export function SiteCard() {
                 className={linkAccentClassName}
               >
                 {t('Contact.github')}
+                {newTabHint}
               </a>
             </li>
             <li>
@@ -184,6 +192,7 @@ export function SiteCard() {
                 className={linkAccentClassName}
               >
                 {t('Contact.linkedin')}
+                {newTabHint}
               </a>
             </li>
           </ul>

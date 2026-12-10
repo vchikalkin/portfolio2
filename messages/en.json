@@ -73,5 +73,8 @@
     "light": "Light theme",
     "dark": "Dark theme",
     "system": "System theme"
+  },
+  "A11y": {
+    "newTab": "opens in a new tab"
   }
 }
