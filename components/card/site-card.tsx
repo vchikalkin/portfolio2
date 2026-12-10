@@ -9,9 +9,14 @@ import { projectItems } from '@/data/projects';
 import { skillItems } from '@/data/skills';
 import { cn } from '@/lib/utils';
 
+/** Extra hit area via padding + negative margin (layout gaps stay the same). */
+const linkHitAreaClassName = '-mx-1 -my-1.5 px-1 py-1.5';
+
 /** Purple accent + underline on hover/focus only. */
-const linkAccentClassName =
-  'underline-offset-4 transition-colors hover:text-accent hover:underline focus-visible:text-accent focus-visible:underline';
+const linkAccentClassName = cn(
+  'inline-block underline-offset-4 transition-colors hover:text-accent hover:underline focus-visible:text-accent focus-visible:underline',
+  linkHitAreaClassName,
+);
 const linkAccentInGroupClassName =
   'underline-offset-4 transition-colors group-hover:text-accent group-hover:underline group-focus-visible:text-accent group-focus-visible:underline';
 
@@ -31,7 +36,10 @@ export function SiteCard() {
             href={resumeHref}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-sm font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70"
+            className={cn(
+              'text-sm font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70',
+              linkHitAreaClassName,
+            )}
           >
             {t('Card.resume')}
           </a>
@@ -64,7 +72,7 @@ export function SiteCard() {
                       href={item.url}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="group block"
+                      className={cn('group block', linkHitAreaClassName)}
                     >
                       <div
                         className={cn(
@@ -142,7 +150,10 @@ export function SiteCard() {
                 href={siteConfig.links.telegram}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70"
+                className={cn(
+                  'inline-block font-medium text-foreground underline underline-offset-4 transition-opacity hover:opacity-70',
+                  linkHitAreaClassName,
+                )}
               >
                 {t('Contact.telegram')}
               </a>
