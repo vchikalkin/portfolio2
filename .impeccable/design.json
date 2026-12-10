@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-10T07:33:00.000Z",
+  "title": "Design System: vchikalkin.dev",
+  "extensions": {
+    "colorMeta": {
+      "primary": {
+        "role": "primary",
+        "displayName": "Engineer Teal",
+        "canonical": "#1f6b5c",
+        "tonalRamp": [
+          "#0c2e28",
+          "#134038",
+          "#1f6b5c",
+          "#2a8572",
+          "#3d9b88",
+          "#6bb5a5",
+          "#a3d4c9",
+          "#e6f4f0"
+        ]
+      },
+      "background-light": {
+        "role": "neutral",
+        "displayName": "Cool Paper",
+        "canonical": "#f2f3f5",
+        "tonalRamp": [
+          "#15171a",
+          "#3a3e44",
+          "#5c6370",
+          "#8b919c",
+          "#b8bcc4",
+          "#d7dbe0",
+          "#e8eaed",
+          "#f2f3f5"
+        ]
+      },
+      "foreground-light": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "#15171a",
+        "tonalRamp": [
+          "#09090b",
+          "#15171a",
+          "#3a3e44",
+          "#5c6370",
+          "#8b919c",
+          "#d7dbe0",
+          "#e8eaed",
+          "#fafafa"
+        ]
+      },
+      "background-dark": {
+        "role": "neutral",
+        "displayName": "Near Black",
+        "canonical": "#09090b",
+        "tonalRamp": [
+          "#09090b",
+          "#18181b",
+          "#27272a",
+          "#3f3f46",
+          "#71717a",
+          "#a1a1aa",
+          "#e4e4e7",
+          "#fafafa"
+        ]
+      },
+      "muted-foreground-light": {
+        "role": "neutral",
+        "displayName": "Mist Label",
+        "canonical": "#5c6370",
+        "tonalRamp": [
+          "#15171a",
+          "#3a3e44",
+          "#5c6370",
+          "#7a8290",
+          "#9aa1ad",
+          "#c4c8d0",
+          "#e8eaed",
+          "#f2f3f5"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Person name only; largest type on the card."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Profession/tagline and readable supporting copy."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Section headings over inventory lists."
+      },
+      "mono": {
+        "displayName": "Mono",
+        "purpose": "Employment periods and tabular fragments."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "color-transition",
+        "value": "color 150ms ease, background-color 150ms ease, opacity 150ms ease",
+        "purpose": "Quiet state changes on links and toggles; honor prefers-reduced-motion for scroll."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "md", "value": "768px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Toggle active",
+      "kind": "button",
+      "refersTo": "toggle-active",
+      "description": "Selected locale/theme segment: ink/paper invert.",
+      "html": "<button type=\"button\" class=\"ds-toggle-active\" aria-pressed=\"true\">EN</button>",
+      "css": ".ds-toggle-active { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75rem; height: 1.75rem; padding: 0 0.5rem; border-radius: 0.375rem; border: none; background: #15171a; color: #f2f3f5; font: 500 0.75rem/1 \"IBM Plex Sans\", system-ui, sans-serif; cursor: pointer; } .ds-toggle-active:focus-visible { outline: 2px solid #1f6b5c; outline-offset: 2px; } .dark .ds-toggle-active { background: #fafafa; color: #09090b; }"
+    },
+    {
+      "name": "Toggle idle",
+      "kind": "button",
+      "refersTo": "toggle-idle",
+      "description": "Unselected segment in the locale/theme group.",
+      "html": "<button type=\"button\" class=\"ds-toggle-idle\" aria-pressed=\"false\">RU</button>",
+      "css": ".ds-toggle-idle { display: inline-flex; align-items: center; justify-content: center; min-width: 1.75rem; height: 1.75rem; padding: 0 0.5rem; border-radius: 0.375rem; border: none; background: transparent; color: #5c6370; font: 500 0.75rem/1 \"IBM Plex Sans\", system-ui, sans-serif; cursor: pointer; } .ds-toggle-idle:hover { background: #e8eaed; color: #15171a; } .ds-toggle-idle:focus-visible { outline: 2px solid #1f6b5c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Skill chip",
+      "kind": "chip",
+      "refersTo": "chip-skill",
+      "description": "Stack inventory tag; not a hype badge.",
+      "html": "<span class=\"ds-chip-skill\">TypeScript</span>",
+      "css": ".ds-chip-skill { display: inline-block; padding: 0.125rem 0.5rem; border-radius: 0.375rem; border: 1px solid rgba(21, 23, 26, 0.12); background: #e8eaed; color: #15171a; font: 400 0.75rem/1.25 \"IBM Plex Sans\", system-ui, sans-serif; }"
+    },
+    {
+      "name": "Project link",
+      "kind": "nav",
+      "refersTo": "link-accent-hover",
+      "description": "Scannable project/contact text link with teal hover.",
+      "html": "<a class=\"ds-link-accent\" href=\"#\">Portfolio site</a>",
+      "css": ".ds-link-accent { color: #15171a; font: 500 0.875rem/1.25 \"IBM Plex Sans\", system-ui, sans-serif; text-decoration: none; cursor: pointer; } .ds-link-accent:hover { color: #1f6b5c; text-decoration: underline; text-underline-offset: 4px; } .ds-link-accent:focus-visible { outline: 2px solid #1f6b5c; outline-offset: 2px; }"
+    },
+    {
+      "name": "Display name",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "Leading person name; Source Serif 4.",
+      "html": "<h1 class=\"ds-display-name\">Vladislav Chikalkin</h1>",
+      "css": ".ds-display-name { margin: 0; font: 500 3.75rem/1 \"Source Serif 4\", Georgia, serif; letter-spacing: -0.025em; color: #15171a; text-wrap: balance; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Чистая визитка инженера",
+    "overview": "This site is a personal calling card for a Senior Frontend / Fullstack engineer. An HR visitor of any technical depth should understand who this is, what they do, and where to click within the first seconds. Orientation should feel familiar and calm: home, not a showroom. Craft shows in typography pairing, spacing, and quiet teal accent — proof the author can make something polished — without spectacle, decoration stacks, or portfolio theater. Density stays low; lists stay lists; chrome (locale, theme) recedes behind the person.",
+    "keyCharacteristics": [
+      "Name and profession lead at large display scale",
+      "One accent (teal) used sparingly for interaction and selection",
+      "Flat surfaces; depth via contrast and borders, not shadows",
+      "Bilingual, light/dark parity",
+      "No distractors: no fake stats, no hero collage, no motion noise"
+    ],
+    "rules": [
+      {
+        "name": "The Quiet Accent Rule",
+        "body": "Teal appears on interaction and tokens, not as large fills or gradients.",
+        "section": "colors"
+      },
+      {
+        "name": "The Instant Read Rule",
+        "body": "Color must never compete with the name/role block or bury the contact path.",
+        "section": "colors"
+      },
+      {
+        "name": "The Name First Rule",
+        "body": "Nothing in the first viewport outranks the display name and profession line.",
+        "section": "typography"
+      },
+      {
+        "name": "The Flat-By-Default Rule",
+        "body": "Do not introduce ambient shadows, glow, or glass to add depth.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do lead with large name + profession before any inventory.",
+      "Do keep Experience, Stack, Projects, and footer as clear lists.",
+      "Do preserve bilingual parity and working light/dark themes.",
+      "Do use teal sparingly for interaction feedback.",
+      "Do make Telegram and resume the obvious success paths when present."
+    ],
+    "donts": [
+      "Don't stack distractors (stats strips, fake testimonials, decorative grids, glass, glow).",
+      "Don't bury contact under secondary marketing sections.",
+      "Don't replace list inventory with card grids or bento for their own sake.",
+      "Don't outshine the person with chrome, motion, or ornamental UI.",
+      "Don't invent case studies, metrics, or claims not in product evidence."
+    ]
+  }
+}
